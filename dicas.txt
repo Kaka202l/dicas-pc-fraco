@@ -1,0 +1,30 @@
+# Banco de dicas — uma por linha. O robô gira por dia do ano.
+Seu SSD vive cheio? Limpe a pasta de downloads e apague instaladores antigos hoje.
+Desligue programas que iniciam com o sistema: menos RAM livre pra jogo.
+No Steam, desative a sobreposição (overlay) nas configurações: libera RAM e FPS.
+Desligue a gravação de gameplay do Steam se não usa: gravar vídeo em tempo real custa CPU.
+Desative o pré-cache de shaders do Steam em PC fraco: evita travadas processando shader em update.
+Feche o navegador antes de jogar: cada aba aberta come centenas de MB.
+Use Linux LXQt em notebook antigo: consome uma fração da RAM do Windows.
+Tema escuro + sem animações na Steam rende mais FPS que aparência bonita.
+Proton: se travar no DXVK, force PROTON_USE_WINED3D=1 nas opções de inicialização.
+Jogo travando no menu? Abaixe a resolução e desative o VSync antes de tudo.
+Modo janela sem bordas costuma rodar melhor que tela cheia em PC fraco.
+Limpe a pasta steamapps/shadercache de vez em quando: ela só cresce.
+Troque o HDD mecânico por SSD: é o upgrade com maior ganho por real investido.
+Pasta térmica velha = throttling. Reaplique pasta térmica a cada 1-2 anos.
+PC esquentando? Sopre o cooler e aspire a saída de ar com o notebook desligado.
+Limitador de FPS (in-game ou via Proton) deixa o jogo mais liso que FPS solto.
+Feche o Discord/Spotify antes de jogar: eles disputam CPU e RAM com o jogo.
+Use o modo compacto da biblioteca da Steam: renderiza muito menos coisa.
+Atualize o driver de vídeo só se o jogo pedir: driver novo às vezes piora em GPU antiga.
+No Linux, gamescope ajuda a rodar jogo Windows com menos overhead.
+Desative efeitos de transparência do sistema: menos GPU pra mesma imagem.
+Jogos leves antigos via Proton costumam rodar melhores que os nativos mal otimizados.
+Se o jogo é 32 bits, ele usa no máximo ~3 GB de RAM: feche o resto antes.
+Monitoramento: abra o gerenciador de tarefas e ache quem come sua RAM antes de formatar.
+Formatar sem otimizar só adia: desative telemetria e serviços desnecessários depois.
+Cabo de rede em vez de Wi-Fi longe do roteador reduz spikes de ping em jogo online.
+Resolução interna menor + upscale rende mais FPS que tudo no mínimo em 1080p.
+Feche o cliente de jogos que não está usando (Steam/Epic/GOG) enquanto joga outro.
+SSD com menos de 10% livre perde desempenho: libere espaço nas pastas grandes.
